@@ -1,0 +1,15 @@
+MON ENTRAINEMENT — INSTALLATION SUR PIXEL 8A
+
+Le dossier contient une petite application web progressive (PWA), pensée pour un écran de téléphone.
+Elle conserve les cases cochées et les séances ajoutées dans le stockage local du navigateur.
+
+IMPORTANT : une PWA ne peut pas être installée directement depuis un dossier ZIP. Il faut d'abord publier le contenu du dossier sur un hébergement HTTPS (par exemple GitHub Pages ou un hébergement web personnel). Une fois l'adresse HTTPS ouverte dans Chrome sur le Pixel : menu ⋮ > Installer l'application (ou Ajouter à l'écran d'accueil).
+
+FONCTIONS :
+- Séances A et B préremplies avec les durées, consignes et charges indicatives.
+- Cases à cocher avec sauvegarde locale.
+- Chronomètre simple.
+- Ajout d'exercices à une séance et création de nouvelles séances pour adapter le programme au fil de l'évolution physique.
+- Mise en cache pour consultation hors connexion après le premier chargement.
+
+Les charges indiquées ne sont que des points de départ : vérifier la machine et la technique avec un coach. Adapter toute activité à la tolérance des pieds et aux avis du médecin/podologue.
